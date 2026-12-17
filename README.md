@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 Final-year B.Tech AI student at Gautam Buddha University (CGPA: 9.0), graduating 2026.<br>🔭 Currently building Mentora — a RAG-based AI chatbot for GBU using LangChain, Gemini 2.5 Flash, Pinecone & FastAPI.<br>🛡️ Ex-Intern @ DRDO DMSRDE Kanpur — worked on steganography-based data security systems.<br>💻 I love building things across the stack — React, Node.js, Express, MongoDB, TailwindCSS, Python & LLM APIs.<br>🤖 Passionate about the intersection of Full Stack Development & AI Engineering.<br>🌱 Currently exploring Agentic AI, RAG pipelines & real-time AI applications.<br>⚡ Fun fact: I analyze BGMI games the same way I debug code — one frame at a time.<br>
+🎓 B.Tech AI student at Gautam Buddha University (CGPA: 8.0), graduated in 2026.<br>🔭 Currently building Mentora — a RAG-based AI chatbot for GBU using LangChain, Gemini 2.5 Flash, Pinecone & FastAPI.<br>🛡️ Ex-Intern @ DRDO DMSRDE Kanpur — worked on steganography-based data security systems.<br>💻 I love building things across the stack — React, Node.js, Express, MongoDB, TailwindCSS, Python & LLM APIs.<br>🤖 Passionate about the intersection of Full Stack Development & AI Engineering.<br>🌱 Currently exploring Agentic AI, RAG pipelines & real-time AI applications.<br>⚡ Fun fact: I analyze BGMI games the same way I debug code — one frame at a time.<br>
 
 
 ## 🌐 Socials:
