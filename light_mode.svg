@@ -1,31 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" font-family="Consolas,'Courier New',monospace" width="985px" height="530px" font-size="16px">
 <style>
 .key{fill:#953800} .value{fill:#24292f} .cc{fill:#c2cfde} .header{fill:#0a3069}
-.add{fill:#1a7f37} .del{fill:#cf222e} .art{fill:#57606a}
+.add{fill:#1a7f37} .del{fill:#cf222e} .art{fill:#3d444d;font-size:9px}
 text,tspan{white-space:pre}
 </style>
 <rect width="983px" height="528px" x="1" y="1" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" rx="15"/>
-<text x="15" y="79" class="art">
-<tspan x="15" y="79">---------------=+****=---------=+=======</tspan>
-<tspan x="15" y="99">========-:-=+*##%@@@@%*---------=-======</tspan>
-<tspan x="15" y="119">----------=#@@@@@@@@@@@#=-------+=======</tspan>
-<tspan x="15" y="139">=---:::::::#@%:.::=#%@@@+------=+=-:====</tspan>
-<tspan x="15" y="159">****+++++===%+:++-+##*@*:::::::-=======+</tspan>
-<tspan x="15" y="179">#########***=..-::+--=++==+===-=++++: -+</tspan>
-<tspan x="15" y="199">#%######%###*:..:=#*+*****###**#####=:-=</tspan>
-<tspan x="15" y="219">########%###%%+=-=*#%#*########%%%%%+:-=</tspan>
-<tspan x="15" y="239">########%#%#%*--=#%%%+#%######%%**++=---</tspan>
-<tspan x="15" y="259">********#####..=.-++-+@@@@%%####==------</tspan>
-<tspan x="15" y="279">******+***###*-..::..%%%%%%%###%+-==----</tspan>
-<tspan x="15" y="299">**+++**####**#=  .. +%%###%%%%%@%+-=----</tspan>
-<tspan x="15" y="319">**++*##*####*#=  . :%%%##%%%@@@@@@+-----</tspan>
-<tspan x="15" y="339">****#%#**#####*    *%##%@@@@@@@@%@@*----</tspan>
-<tspan x="15" y="359">***##%%#*######   :%##%@@@@@@@@%%%%@#---</tspan>
-<tspan x="15" y="379">***#%@@#**#%##%:  *%%@@@@@@@@@@@%%%%%%--</tspan>
-<tspan x="15" y="399">*#%%%@@%*##%##%+ :--=*#@@@@@@##@%%%%%%#=</tspan>
-<tspan x="15" y="419">#%%%@@@#*#%%%%%%.:-.:==+==%%%####%###%@%</tspan>
-<tspan x="15" y="439">%###%%##***++++#=:+--++=-:#%%%%%%@@@@@@@</tspan>
-<tspan x="15" y="459">%%%%###*:....--+#*%@@%%#**%@@@@@@@@@@@@@</tspan>
+<text x="44" y="112.6" class="art">
+<tspan x="44" y="112.6">                             *#####%#</tspan>
+<tspan x="44" y="124.0">                         *#%##@@%@@@@@#*</tspan>
+<tspan x="44" y="135.4">                    *##%%#%%@@@@@@%%%%@@%</tspan>
+<tspan x="44" y="146.8">                  ##@@@@@%%@@@@@@@@@@@@@@%</tspan>
+<tspan x="44" y="158.2">                 #%@@@@@@@@@%@@%@@@@@@@@@@@%</tspan>
+<tspan x="44" y="169.6">                 %%@@@@#=-=++++**#%@@@@@@@@@</tspan>
+<tspan x="44" y="181.0">                  %@@@#-::::-----+*###@@@@@@</tspan>
+<tspan x="44" y="192.4">                   @@@+-==++*++*#%%%%%*%@@@</tspan>
+<tspan x="44" y="203.8">                    *%-+*#@%%+=#%##%##*+%%#</tspan>
+<tspan x="44" y="215.2">                    +=-:-----::=*=-==+++*##</tspan>
+<tspan x="44" y="226.6">                    +-=--:---=+#%#+=+****#</tspan>
+<tspan x="44" y="238.0">                     -==---+++**#%%%*####</tspan>
+<tspan x="44" y="249.4">                       ====+++**#####%#%</tspan>
+<tspan x="44" y="260.8">                        **+====**###%@%*</tspan>
+<tspan x="44" y="272.2">                        ==*##%@@@@@@%#%=%%</tspan>
+<tspan x="44" y="283.6">                       :==-=+*#%%%###%+=@@%%%</tspan>
+<tspan x="44" y="295.0">                 ####+.:=#-===+*****#=-@@@@@@@@%%%%%</tspan>
+<tspan x="44" y="306.4">           ########%#=-::%+===++++++=-%@@@@@@@@@@@@%%%%###</tspan>
+<tspan x="44" y="317.8">      ****########%####+--==-======-:*%%%%%%@%%%%%%%#%%%%#%%#</tspan>
+<tspan x="44" y="329.2">     #*##########%#####%*..:--=----:=%%%%%%%%%%##%@%%%%%%%%@%</tspan>
+<tspan x="44" y="340.6">    *%#################%+..::.-=-:.:#%%%%%%%%%%#%@%%%%%%%%%@@%*</tspan>
+<tspan x="44" y="352.0">    *%######%##########%+......=.::*%%%%%%%%%%%@@%%%%%%%%@@@@@@%</tspan>
+<tspan x="44" y="363.4">   *#%#################%+....:-:-:=%%%%%%%%%#%@%%%%@@@@@@@@@%%%@</tspan>
+<tspan x="44" y="374.8">  *##%%########%%%#####%*....-+::.#%%%%%%%%%@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="44" y="386.2"> *#%%%@#######%#%%%####%#:..::...+%%%%%%%#%@@@@@@@@@@@@@@@@@@@@@</tspan>
+<tspan x="44" y="397.6">*%%%%%@@#######%%%%%%###%-:.....:%%%%%%#%@@@@@@@@@@@@@@@@@%%%%%%</tspan>
+<tspan x="44" y="409.0">###%%%@@%#%####%%%%%%%%#%+:.....*%%%%%%@@@@@@@@@@@@@@@@@@@@%%%@@</tspan>
+<tspan x="44" y="420.4">##%%%%@@@#%###%%%%%%%%%%%*::...-%%%%%@@@@@@@@@@@@@@@@@@@@@@%%%%%</tspan>
 </text>
 <text x="405" y="69" fill="#24292f">
 <tspan x="405" y="69"><tspan class="header">thegamma47@github</tspan> <tspan class="cc">————————————————————————————————————————</tspan></tspan>
@@ -42,8 +50,8 @@ text,tspan{white-space:pre}
 <tspan x="405" y="349"><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> ........................... </tspan><tspan class="value">in/abhayrajpoot7380</tspan></tspan>
 <tspan x="405" y="369"><tspan class="key">Portfolio</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">abhayrajput47.vercel.app</tspan></tspan>
 <tspan x="405" y="409"><tspan class="cc">—</tspan> <tspan class="header">GitHub Stats</tspan> <tspan class="cc">———————————————————————————————————————————</tspan></tspan>
-<tspan x="405" y="429"><tspan class="key">Repos</tspan>:<tspan class="cc"> ..... </tspan><tspan class="value">6 {Contributed: 1}</tspan><tspan class="cc"> | </tspan><tspan class="key">Stars</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">2</tspan></tspan>
+<tspan x="405" y="429"><tspan class="key">Repos</tspan>:<tspan class="cc"> ..... </tspan><tspan class="value">9 {Contributed: 1}</tspan><tspan class="cc"> | </tspan><tspan class="key">Stars</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">2</tspan></tspan>
 <tspan x="405" y="449"><tspan class="key">Commits</tspan>:<tspan class="cc"> ................... </tspan><tspan class="value">67</tspan><tspan class="cc"> | </tspan><tspan class="key">Followers</tspan>:<tspan class="cc"> ......... </tspan><tspan class="value">2</tspan></tspan>
-<tspan x="405" y="469"><tspan class="key">Lines of Code</tspan>: <tspan class="value">12,400</tspan> <tspan class="cc">(</tspan> <tspan class="add">13,153++</tspan><tspan class="cc">,</tspan> <tspan class="del">753--</tspan> <tspan class="cc">)</tspan></tspan>
+<tspan x="405" y="469"><tspan class="key">Lines of Code</tspan>: <tspan class="value">17,359</tspan> <tspan class="cc">(</tspan> <tspan class="add">18,112++</tspan><tspan class="cc">,</tspan> <tspan class="del">753--</tspan> <tspan class="cc">)</tspan></tspan>
 </text>
 </svg>
