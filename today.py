@@ -43,7 +43,7 @@ ABOUT = [
 CONTACT = [
     ("Email", "abhayrajput11104@gmail.com"),
     ("LinkedIn", "in/abhayrajpoot7380"),
-    ("Portfolio", "abhayrajput47.vercel.app"),
+    ("Portfolio", "abhayrajpoot47.vercel.app"),
 ]
 
 # ----------------------------------------------------------------------------
