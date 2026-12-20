@@ -1,12 +1,12 @@
-# Hi, I'm Abhay 👋
+<a href="https://github.com/thegamma47">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
+    <img alt="Abhay Rajpoot's GitHub profile card" src="light_mode.svg">
+  </picture>
+</a>
 
-B.Tech AI graduate (2026) from Gautam Buddha University, looking for entry-level Full Stack and AI Engineer roles.
-
-## What I've built
-- **[CodeSentinel](https://code-sentinel-steel.vercel.app)**: paste a GitHub repo URL, get an AI code review report (FastAPI, React, RAG)
-- **[EvalLab](https://evallab-vercel.vercel.app)**: run one prompt on two LLMs and score them against your test cases (MERN, Groq)
-
-## Stack
-JavaScript, TypeScript, Python · React, Node.js, Express, FastAPI · MongoDB, MySQL · LangChain, RAG · Docker
-
-📫 abhayrajput11104@gmail.com · [LinkedIn](https://linkedin.com/in/abhayrajpoot7380)
+<p align="center">
+  <a href="https://abhayrajput47.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/abhayrajpoot7380/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:abhayrajput11104@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>

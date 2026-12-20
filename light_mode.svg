@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Consolas,'Courier New',monospace" width="985px" height="530px" font-size="16px">
+<style>
+.key{fill:#953800} .value{fill:#24292f} .cc{fill:#c2cfde} .header{fill:#0a3069}
+.add{fill:#1a7f37} .del{fill:#cf222e} .art{fill:#57606a}
+text,tspan{white-space:pre}
+</style>
+<rect width="983px" height="528px" x="1" y="1" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" rx="15"/>
+<text x="15" y="79" class="art">
+<tspan x="15" y="79">---------------=+****=---------=+=======</tspan>
+<tspan x="15" y="99">========-:-=+*##%@@@@%*---------=-======</tspan>
+<tspan x="15" y="119">----------=#@@@@@@@@@@@#=-------+=======</tspan>
+<tspan x="15" y="139">=---:::::::#@%:.::=#%@@@+------=+=-:====</tspan>
+<tspan x="15" y="159">****+++++===%+:++-+##*@*:::::::-=======+</tspan>
+<tspan x="15" y="179">#########***=..-::+--=++==+===-=++++: -+</tspan>
+<tspan x="15" y="199">#%######%###*:..:=#*+*****###**#####=:-=</tspan>
+<tspan x="15" y="219">########%###%%+=-=*#%#*########%%%%%+:-=</tspan>
+<tspan x="15" y="239">########%#%#%*--=#%%%+#%######%%**++=---</tspan>
+<tspan x="15" y="259">********#####..=.-++-+@@@@%%####==------</tspan>
+<tspan x="15" y="279">******+***###*-..::..%%%%%%%###%+-==----</tspan>
+<tspan x="15" y="299">**+++**####**#=  .. +%%###%%%%%@%+-=----</tspan>
+<tspan x="15" y="319">**++*##*####*#=  . :%%%##%%%@@@@@@+-----</tspan>
+<tspan x="15" y="339">****#%#**#####*    *%##%@@@@@@@@%@@*----</tspan>
+<tspan x="15" y="359">***##%%#*######   :%##%@@@@@@@@%%%%@#---</tspan>
+<tspan x="15" y="379">***#%@@#**#%##%:  *%%@@@@@@@@@@@%%%%%%--</tspan>
+<tspan x="15" y="399">*#%%%@@%*##%##%+ :--=*#@@@@@@##@%%%%%%#=</tspan>
+<tspan x="15" y="419">#%%%@@@#*#%%%%%%.:-.:==+==%%%####%###%@%</tspan>
+<tspan x="15" y="439">%###%%##***++++#=:+--++=-:#%%%%%%@@@@@@@</tspan>
+<tspan x="15" y="459">%%%%###*:....--+#*%@@%%#**%@@@@@@@@@@@@@</tspan>
+</text>
+<text x="405" y="69" fill="#24292f">
+<tspan x="405" y="69"><tspan class="header">thegamma47@github</tspan> <tspan class="cc">————————————————————————————————————————</tspan></tspan>
+<tspan x="405" y="109"><tspan class="key">OS</tspan>:<tspan class="cc"> ...................................... </tspan><tspan class="value">Windows, macOS</tspan></tspan>
+<tspan x="405" y="129"><tspan class="key">Uptime</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">22 years, 2 months, 10 days</tspan></tspan>
+<tspan x="405" y="149"><tspan class="key">Host</tspan>:<tspan class="cc"> .......................... </tspan><tspan class="value">Gautam Buddha University</tspan></tspan>
+<tspan x="405" y="169"><tspan class="key">Kernel</tspan>:<tspan class="cc"> ................................ </tspan><tspan class="value">B.Tech AI (2026)</tspan></tspan>
+<tspan x="405" y="189"><tspan class="key">IDE</tspan>:<tspan class="cc"> .......... </tspan><tspan class="value">VS Code, Cursor, Claude Code, Antigravity</tspan></tspan>
+<tspan x="405" y="229"><tspan class="key">Languages.Programming</tspan>:<tspan class="cc"> ...... </tspan><tspan class="value">Python, TypeScript, JS, SQL</tspan></tspan>
+<tspan x="405" y="249"><tspan class="key">Languages.Real</tspan>:<tspan class="cc"> .......................... </tspan><tspan class="value">Hindi, English</tspan></tspan>
+<tspan x="405" y="269"><tspan class="key">Hobbies</tspan>:<tspan class="cc"> .......................................... </tspan><tspan class="value">Music</tspan></tspan>
+<tspan x="405" y="309"><tspan class="cc">—</tspan> <tspan class="header">Contact</tspan> <tspan class="cc">————————————————————————————————————————————————</tspan></tspan>
+<tspan x="405" y="329"><tspan class="key">Email</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="value">abhayrajput11104@gmail.com</tspan></tspan>
+<tspan x="405" y="349"><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> ........................... </tspan><tspan class="value">in/abhayrajpoot7380</tspan></tspan>
+<tspan x="405" y="369"><tspan class="key">Portfolio</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">abhayrajput47.vercel.app</tspan></tspan>
+<tspan x="405" y="409"><tspan class="cc">—</tspan> <tspan class="header">GitHub Stats</tspan> <tspan class="cc">———————————————————————————————————————————</tspan></tspan>
+<tspan x="405" y="429"><tspan class="key">Repos</tspan>:<tspan class="cc"> ..... </tspan><tspan class="value">9 {Contributed: 1}</tspan><tspan class="cc"> | </tspan><tspan class="key">Stars</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">2</tspan></tspan>
+<tspan x="405" y="449"><tspan class="key">Commits</tspan>:<tspan class="cc"> ................... </tspan><tspan class="value">65</tspan><tspan class="cc"> | </tspan><tspan class="key">Followers</tspan>:<tspan class="cc"> ......... </tspan><tspan class="value">2</tspan></tspan>
+<tspan x="405" y="469"><tspan class="key">Lines of Code</tspan>: <tspan class="value">16,848</tspan> <tspan class="cc">(</tspan> <tspan class="add">17,589++</tspan><tspan class="cc">,</tspan> <tspan class="del">741--</tspan> <tspan class="cc">)</tspan></tspan>
+</text>
+</svg>
